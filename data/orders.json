@@ -1,1 +1,164 @@
-[]
+[
+    {
+        "id": "ES26112914563388",
+        "customer_id": "dac65c65eccbc01707661ba07d757d7a",
+        "name": "Sinha Islam",
+        "phone": "01720389381",
+        "address": "Joydebpur, Gazipur-1700",
+        "items": [
+            {
+                "name": "Ceramic Coffee Mug",
+                "price": 250,
+                "qty": 1
+            }
+        ],
+        "total": 250,
+        "status": "Placed",
+        "date": "29 Nov 2026, 02:56 PM",
+        "payment_status": "Paid"
+    },
+    {
+        "id": "ES26113007311559",
+        "customer_id": "bbf27e279d3587a748af72c867711afb",
+        "name": "jakia",
+        "phone": "01832938043",
+        "address": "gazipur",
+        "items": [
+            {
+                "name": "Wireless Headphones",
+                "price": 1850,
+                "qty": 1
+            }
+        ],
+        "total": 1850,
+        "status": "Placed",
+        "date": "30 Nov 2026, 07:31 AM",
+        "payment_status": "Pending"
+    },
+    {
+        "id": "ES26120113341331",
+        "customer_id": "2fa4e55400bad7e60a5ef8841a36d72e",
+        "name": "Rafin Akter",
+        "email": "abdullah.noman.premium@gmail.com",
+        "phone": "01720389381",
+        "address": "Gazipur",
+        "items": [
+            {
+                "product_id": 1,
+                "name": "Wireless Headphones",
+                "price": 1850,
+                "qty": 1
+            }
+        ],
+        "total": 1850,
+        "status": "Cancelled",
+        "payment_method": "Cash on Delivery",
+        "payment_status": "Pending",
+        "email_status": "Failed",
+        "customer_email_status": "Failed",
+        "admin_email_status": "Failed",
+        "date": "01 Dec 2026, 01:34 PM"
+    },
+    {
+        "id": "ES26120113380380",
+        "customer_id": "2fa4e55400bad7e60a5ef8841a36d72e",
+        "name": "Noman Sultana",
+        "email": "abdullah.noman.premium@gmail.com",
+        "phone": "01720389381",
+        "address": "Joydebpur",
+        "items": [
+            {
+                "product_id": 14,
+                "name": "Sports Shoes",
+                "price": 1850,
+                "qty": 1
+            }
+        ],
+        "total": 1850,
+        "status": "Cancelled",
+        "payment_method": "Cash on Delivery",
+        "payment_status": "Pending",
+        "email_status": "Failed",
+        "customer_email_status": "Failed",
+        "admin_email_status": "Failed",
+        "date": "01 Dec 2026, 01:38 PM"
+    },
+    {
+        "id": "ES26120113531423",
+        "customer_id": "2fa4e55400bad7e60a5ef8841a36d72e",
+        "name": "Rafin Akter",
+        "email": "abdullah.noman.premium@gmail.com",
+        "phone": "01720389381",
+        "address": "Gaziput",
+        "items": [
+            {
+                "product_id": 2,
+                "name": "Bluetooth Speaker",
+                "price": 1450,
+                "qty": 1
+            }
+        ],
+        "total": 1450,
+        "status": "Placed",
+        "payment_method": "Cash on Delivery",
+        "payment_status": "Pending",
+        "email_status": "Failed",
+        "customer_email_status": "Failed",
+        "admin_email_status": "Failed",
+        "date": "01 Dec 2026, 01:53 PM"
+    },
+    {
+        "id": "ES26120114092811",
+        "customer_id": "2fa4e55400bad7e60a5ef8841a36d72e",
+        "name": "Noman Sultana",
+        "email": "abdullah.noman.premium@gmail.com",
+        "phone": "01720389381",
+        "address": "uttara",
+        "items": [
+            {
+                "product_id": 3,
+                "name": "Smart Watch",
+                "price": 2200,
+                "qty": 1
+            }
+        ],
+        "total": 2200,
+        "status": "Placed",
+        "payment_method": "Cash on Delivery",
+        "payment_status": "Paid",
+        "email_status": "Sent",
+        "customer_email_status": "Sent",
+        "admin_email_status": "Sent",
+        "date": "01 Dec 2026, 02:09 PM"
+    },
+    {
+        "id": "ES26120114304837",
+        "customer_id": "2fa4e55400bad7e60a5ef8841a36d72e",
+        "name": "Tenny hasan",
+        "email": "marjana.t@uttarauniversity.edu.bd",
+        "phone": "01798632589",
+        "address": "Tongi",
+        "items": [
+            {
+                "product_id": 6,
+                "name": "Mechanical Keyboard",
+                "price": 1950,
+                "qty": 1
+            },
+            {
+                "product_id": 7,
+                "name": "Power Bank 20000mAh",
+                "price": 1650,
+                "qty": 1
+            }
+        ],
+        "total": 3600,
+        "status": "Placed",
+        "payment_method": "Cash on Delivery",
+        "payment_status": "Pending",
+        "email_status": "Sent",
+        "customer_email_status": "Sent",
+        "admin_email_status": "Sent",
+        "date": "01 Dec 2026, 02:30 PM"
+    }
+]

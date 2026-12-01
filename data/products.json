@@ -1,402 +1,452 @@
 [
-  {
-    "id": 1,
-    "name": "Wireless Headphones",
-    "category": "Electronics",
-    "price": 1850,
-    "emoji": "🎧",
-    "description": "Wireless Headphones is a useful quality product from our Electronics collection."
-  },
-  {
-    "id": 2,
-    "name": "Bluetooth Speaker",
-    "category": "Electronics",
-    "price": 1450,
-    "emoji": "🔊",
-    "description": "Bluetooth Speaker is a useful quality product from our Electronics collection."
-  },
-  {
-    "id": 3,
-    "name": "Smart Watch",
-    "category": "Electronics",
-    "price": 2200,
-    "emoji": "⌚",
-    "description": "Smart Watch is a useful quality product from our Electronics collection."
-  },
-  {
-    "id": 4,
-    "name": "USB Flash Drive 64GB",
-    "category": "Electronics",
-    "price": 650,
-    "emoji": "💾",
-    "description": "USB Flash Drive 64GB is a useful quality product from our Electronics collection."
-  },
-  {
-    "id": 5,
-    "name": "Wireless Mouse",
-    "category": "Electronics",
-    "price": 550,
-    "emoji": "🖱️",
-    "description": "Wireless Mouse is a useful quality product from our Electronics collection."
-  },
-  {
-    "id": 6,
-    "name": "Mechanical Keyboard",
-    "category": "Electronics",
-    "price": 1950,
-    "emoji": "⌨️",
-    "description": "Mechanical Keyboard is a useful quality product from our Electronics collection."
-  },
-  {
-    "id": 7,
-    "name": "Power Bank 20000mAh",
-    "category": "Electronics",
-    "price": 1650,
-    "emoji": "🔋",
-    "description": "Power Bank 20000mAh is a useful quality product from our Electronics collection."
-  },
-  {
-    "id": 8,
-    "name": "Phone Charger",
-    "category": "Electronics",
-    "price": 450,
-    "emoji": "🔌",
-    "description": "Phone Charger is a useful quality product from our Electronics collection."
-  },
-  {
-    "id": 9,
-    "name": "Webcam HD",
-    "category": "Electronics",
-    "price": 1250,
-    "emoji": "📷",
-    "description": "Webcam HD is a useful quality product from our Electronics collection."
-  },
-  {
-    "id": 10,
-    "name": "LED Desk Lamp",
-    "category": "Electronics",
-    "price": 850,
-    "emoji": "💡",
-    "description": "LED Desk Lamp is a useful quality product from our Electronics collection."
-  },
-  {
-    "id": 11,
-    "name": "Cotton T-Shirt",
-    "category": "Fashion",
-    "price": 550,
-    "emoji": "👕",
-    "description": "Cotton T-Shirt is a useful quality product from our Fashion collection."
-  },
-  {
-    "id": 12,
-    "name": "Denim Jeans",
-    "category": "Fashion",
-    "price": 1250,
-    "emoji": "👖",
-    "description": "Denim Jeans is a useful quality product from our Fashion collection."
-  },
-  {
-    "id": 13,
-    "name": "Casual Shirt",
-    "category": "Fashion",
-    "price": 950,
-    "emoji": "👔",
-    "description": "Casual Shirt is a useful quality product from our Fashion collection."
-  },
-  {
-    "id": 14,
-    "name": "Sports Shoes",
-    "category": "Fashion",
-    "price": 1850,
-    "emoji": "👟",
-    "description": "Sports Shoes is a useful quality product from our Fashion collection."
-  },
-  {
-    "id": 15,
-    "name": "Leather Wallet",
-    "category": "Fashion",
-    "price": 650,
-    "emoji": "👛",
-    "description": "Leather Wallet is a useful quality product from our Fashion collection."
-  },
-  {
-    "id": 16,
-    "name": "Ladies Handbag",
-    "category": "Fashion",
-    "price": 1450,
-    "emoji": "👜",
-    "description": "Ladies Handbag is a useful quality product from our Fashion collection."
-  },
-  {
-    "id": 17,
-    "name": "Sunglasses",
-    "category": "Fashion",
-    "price": 750,
-    "emoji": "🕶️",
-    "description": "Sunglasses is a useful quality product from our Fashion collection."
-  },
-  {
-    "id": 18,
-    "name": "Wrist Watch",
-    "category": "Fashion",
-    "price": 1150,
-    "emoji": "⌚",
-    "description": "Wrist Watch is a useful quality product from our Fashion collection."
-  },
-  {
-    "id": 19,
-    "name": "Baseball Cap",
-    "category": "Fashion",
-    "price": 350,
-    "emoji": "🧢",
-    "description": "Baseball Cap is a useful quality product from our Fashion collection."
-  },
-  {
-    "id": 20,
-    "name": "Winter Hoodie",
-    "category": "Fashion",
-    "price": 1350,
-    "emoji": "🧥",
-    "description": "Winter Hoodie is a useful quality product from our Fashion collection."
-  },
-  {
-    "id": 21,
-    "name": "Water Bottle",
-    "category": "Home & Kitchen",
-    "price": 350,
-    "emoji": "🧴",
-    "description": "Water Bottle is a useful quality product from our Home & Kitchen collection."
-  },
-  {
-    "id": 22,
-    "name": "Ceramic Coffee Mug",
-    "category": "Home & Kitchen",
-    "price": 250,
-    "emoji": "☕",
-    "description": "Ceramic Coffee Mug is a useful quality product from our Home & Kitchen collection."
-  },
-  {
-    "id": 23,
-    "name": "Frying Pan",
-    "category": "Home & Kitchen",
-    "price": 850,
-    "emoji": "🍳",
-    "description": "Frying Pan is a useful quality product from our Home & Kitchen collection."
-  },
-  {
-    "id": 24,
-    "name": "Dinner Plate Set",
-    "category": "Home & Kitchen",
-    "price": 950,
-    "emoji": "🍽️",
-    "description": "Dinner Plate Set is a useful quality product from our Home & Kitchen collection."
-  },
-  {
-    "id": 25,
-    "name": "Bedsheet Set",
-    "category": "Home & Kitchen",
-    "price": 1250,
-    "emoji": "🛏️",
-    "description": "Bedsheet Set is a useful quality product from our Home & Kitchen collection."
-  },
-  {
-    "id": 26,
-    "name": "Wall Clock",
-    "category": "Home & Kitchen",
-    "price": 650,
-    "emoji": "🕒",
-    "description": "Wall Clock is a useful quality product from our Home & Kitchen collection."
-  },
-  {
-    "id": 27,
-    "name": "Storage Basket",
-    "category": "Home & Kitchen",
-    "price": 450,
-    "emoji": "🧺",
-    "description": "Storage Basket is a useful quality product from our Home & Kitchen collection."
-  },
-  {
-    "id": 28,
-    "name": "Electric Kettle",
-    "category": "Home & Kitchen",
-    "price": 1450,
-    "emoji": "🫖",
-    "description": "Electric Kettle is a useful quality product from our Home & Kitchen collection."
-  },
-  {
-    "id": 29,
-    "name": "Table Fan",
-    "category": "Home & Kitchen",
-    "price": 1850,
-    "emoji": "🌀",
-    "description": "Table Fan is a useful quality product from our Home & Kitchen collection."
-  },
-  {
-    "id": 30,
-    "name": "Cushion Cover",
-    "category": "Home & Kitchen",
-    "price": 300,
-    "emoji": "🛋️",
-    "description": "Cushion Cover is a useful quality product from our Home & Kitchen collection."
-  },
-  {
-    "id": 31,
-    "name": "Learn PHP",
-    "category": "Books",
-    "price": 450,
-    "emoji": "📘",
-    "description": "Learn PHP is a useful quality product from our Books collection."
-  },
-  {
-    "id": 32,
-    "name": "JavaScript Basics",
-    "category": "Books",
-    "price": 520,
-    "emoji": "📗",
-    "description": "JavaScript Basics is a useful quality product from our Books collection."
-  },
-  {
-    "id": 33,
-    "name": "HTML & CSS Guide",
-    "category": "Books",
-    "price": 400,
-    "emoji": "📙",
-    "description": "HTML & CSS Guide is a useful quality product from our Books collection."
-  },
-  {
-    "id": 34,
-    "name": "Python for Beginners",
-    "category": "Books",
-    "price": 550,
-    "emoji": "📕",
-    "description": "Python for Beginners is a useful quality product from our Books collection."
-  },
-  {
-    "id": 35,
-    "name": "Web Design Handbook",
-    "category": "Books",
-    "price": 480,
-    "emoji": "📓",
-    "description": "Web Design Handbook is a useful quality product from our Books collection."
-  },
-  {
-    "id": 36,
-    "name": "English Grammar",
-    "category": "Books",
-    "price": 350,
-    "emoji": "📖",
-    "description": "English Grammar is a useful quality product from our Books collection."
-  },
-  {
-    "id": 37,
-    "name": "Mathematics Guide",
-    "category": "Books",
-    "price": 420,
-    "emoji": "📚",
-    "description": "Mathematics Guide is a useful quality product from our Books collection."
-  },
-  {
-    "id": 38,
-    "name": "Computer Fundamentals",
-    "category": "Books",
-    "price": 500,
-    "emoji": "📔",
-    "description": "Computer Fundamentals is a useful quality product from our Books collection."
-  },
-  {
-    "id": 39,
-    "name": "Story Collection",
-    "category": "Books",
-    "price": 300,
-    "emoji": "📒",
-    "description": "Story Collection is a useful quality product from our Books collection."
-  },
-  {
-    "id": 40,
-    "name": "Science Explorer",
-    "category": "Books",
-    "price": 390,
-    "emoji": "🔬",
-    "description": "Science Explorer is a useful quality product from our Books collection."
-  },
-  {
-    "id": 41,
-    "name": "Football",
-    "category": "Sports",
-    "price": 850,
-    "emoji": "⚽",
-    "description": "Football is a useful quality product from our Sports collection."
-  },
-  {
-    "id": 42,
-    "name": "Cricket Bat",
-    "category": "Sports",
-    "price": 1450,
-    "emoji": "🏏",
-    "description": "Cricket Bat is a useful quality product from our Sports collection."
-  },
-  {
-    "id": 43,
-    "name": "Badminton Racket",
-    "category": "Sports",
-    "price": 950,
-    "emoji": "🏸",
-    "description": "Badminton Racket is a useful quality product from our Sports collection."
-  },
-  {
-    "id": 44,
-    "name": "Yoga Mat",
-    "category": "Sports",
-    "price": 650,
-    "emoji": "🧘",
-    "description": "Yoga Mat is a useful quality product from our Sports collection."
-  },
-  {
-    "id": 45,
-    "name": "Skipping Rope",
-    "category": "Sports",
-    "price": 250,
-    "emoji": "🪢",
-    "description": "Skipping Rope is a useful quality product from our Sports collection."
-  },
-  {
-    "id": 46,
-    "name": "Gym Gloves",
-    "category": "Sports",
-    "price": 450,
-    "emoji": "🥊",
-    "description": "Gym Gloves is a useful quality product from our Sports collection."
-  },
-  {
-    "id": 47,
-    "name": "Basketball",
-    "category": "Sports",
-    "price": 950,
-    "emoji": "🏀",
-    "description": "Basketball is a useful quality product from our Sports collection."
-  },
-  {
-    "id": 48,
-    "name": "Waterproof Sports Bag",
-    "category": "Sports",
-    "price": 1150,
-    "emoji": "🎒",
-    "description": "Waterproof Sports Bag is a useful quality product from our Sports collection."
-  },
-  {
-    "id": 49,
-    "name": "Cycling Helmet",
-    "category": "Sports",
-    "price": 1250,
-    "emoji": "🚴",
-    "description": "Cycling Helmet is a useful quality product from our Sports collection."
-  },
-  {
-    "id": 50,
-    "name": "Table Tennis Set",
-    "category": "Sports",
-    "price": 750,
-    "emoji": "🏓",
-    "description": "Table Tennis Set is a useful quality product from our Sports collection."
-  }
+    {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "category": "Electronics",
+        "price": 1850,
+        "emoji": "🎧",
+        "description": "Wireless Headphones is a useful quality product from our Electronics collection.",
+        "stock": 20
+    },
+    {
+        "id": 2,
+        "name": "Bluetooth Speaker",
+        "category": "Electronics",
+        "price": 1450,
+        "emoji": "🔊",
+        "description": "Bluetooth Speaker is a useful quality product from our Electronics collection.",
+        "stock": 19
+    },
+    {
+        "id": 3,
+        "name": "Smart Watch",
+        "category": "Electronics",
+        "price": 2200,
+        "emoji": "⌚",
+        "description": "Smart Watch is a useful quality product from our Electronics collection.",
+        "stock": 19
+    },
+    {
+        "id": 4,
+        "name": "USB Flash Drive 64GB",
+        "category": "Electronics",
+        "price": 650,
+        "emoji": "💾",
+        "description": "USB Flash Drive 64GB is a useful quality product from our Electronics collection.",
+        "stock": 20
+    },
+    {
+        "id": 5,
+        "name": "Wireless Mouse",
+        "category": "Electronics",
+        "price": 550,
+        "emoji": "🖱️",
+        "description": "Wireless Mouse is a useful quality product from our Electronics collection.",
+        "stock": 20
+    },
+    {
+        "id": 6,
+        "name": "Mechanical Keyboard",
+        "category": "Electronics",
+        "price": 1950,
+        "emoji": "⌨️",
+        "description": "Mechanical Keyboard is a useful quality product from our Electronics collection.",
+        "stock": 19
+    },
+    {
+        "id": 7,
+        "name": "Power Bank 20000mAh",
+        "category": "Electronics",
+        "price": 1650,
+        "emoji": "🔋",
+        "description": "Power Bank 20000mAh is a useful quality product from our Electronics collection.",
+        "stock": 19
+    },
+    {
+        "id": 8,
+        "name": "Phone Charger",
+        "category": "Electronics",
+        "price": 450,
+        "emoji": "🔌",
+        "description": "Phone Charger is a useful quality product from our Electronics collection.",
+        "stock": 20
+    },
+    {
+        "id": 9,
+        "name": "Webcam HD",
+        "category": "Electronics",
+        "price": 1250,
+        "emoji": "📷",
+        "description": "Webcam HD is a useful quality product from our Electronics collection.",
+        "stock": 20
+    },
+    {
+        "id": 10,
+        "name": "LED Desk Lamp",
+        "category": "Electronics",
+        "price": 850,
+        "emoji": "💡",
+        "description": "LED Desk Lamp is a useful quality product from our Electronics collection.",
+        "stock": 20
+    },
+    {
+        "id": 11,
+        "name": "Cotton T-Shirt",
+        "category": "Fashion",
+        "price": 550,
+        "emoji": "👕",
+        "description": "Cotton T-Shirt is a useful quality product from our Fashion collection.",
+        "stock": 20
+    },
+    {
+        "id": 12,
+        "name": "Denim Jeans",
+        "category": "Fashion",
+        "price": 1250,
+        "emoji": "👖",
+        "description": "Denim Jeans is a useful quality product from our Fashion collection.",
+        "stock": 20
+    },
+    {
+        "id": 13,
+        "name": "Casual Shirt",
+        "category": "Fashion",
+        "price": 950,
+        "emoji": "👔",
+        "description": "Casual Shirt is a useful quality product from our Fashion collection.",
+        "stock": 20
+    },
+    {
+        "id": 14,
+        "name": "Sports Shoes",
+        "category": "Fashion",
+        "price": 1850,
+        "emoji": "👟",
+        "description": "Sports Shoes is a useful quality product from our Fashion collection.",
+        "stock": 20
+    },
+    {
+        "id": 15,
+        "name": "Leather Wallet",
+        "category": "Fashion",
+        "price": 650,
+        "emoji": "👛",
+        "description": "Leather Wallet is a useful quality product from our Fashion collection.",
+        "stock": 20
+    },
+    {
+        "id": 16,
+        "name": "Ladies Handbag",
+        "category": "Fashion",
+        "price": 1450,
+        "emoji": "👜",
+        "description": "Ladies Handbag is a useful quality product from our Fashion collection.",
+        "stock": 20
+    },
+    {
+        "id": 17,
+        "name": "Sunglasses",
+        "category": "Fashion",
+        "price": 750,
+        "emoji": "🕶️",
+        "description": "Sunglasses is a useful quality product from our Fashion collection.",
+        "stock": 20
+    },
+    {
+        "id": 18,
+        "name": "Wrist Watch",
+        "category": "Fashion",
+        "price": 1150,
+        "emoji": "⌚",
+        "description": "Wrist Watch is a useful quality product from our Fashion collection.",
+        "stock": 20
+    },
+    {
+        "id": 19,
+        "name": "Baseball Cap",
+        "category": "Fashion",
+        "price": 350,
+        "emoji": "🧢",
+        "description": "Baseball Cap is a useful quality product from our Fashion collection.",
+        "stock": 20
+    },
+    {
+        "id": 20,
+        "name": "Winter Hoodie",
+        "category": "Fashion",
+        "price": 1350,
+        "emoji": "🧥",
+        "description": "Winter Hoodie is a useful quality product from our Fashion collection.",
+        "stock": 20
+    },
+    {
+        "id": 21,
+        "name": "Water Bottle",
+        "category": "Home & Kitchen",
+        "price": 350,
+        "emoji": "🧴",
+        "description": "Water Bottle is a useful quality product from our Home & Kitchen collection.",
+        "stock": 20
+    },
+    {
+        "id": 22,
+        "name": "Ceramic Coffee Mug",
+        "category": "Home & Kitchen",
+        "price": 250,
+        "emoji": "☕",
+        "description": "Ceramic Coffee Mug is a useful quality product from our Home & Kitchen collection.",
+        "stock": 20
+    },
+    {
+        "id": 23,
+        "name": "Frying Pan",
+        "category": "Home & Kitchen",
+        "price": 850,
+        "emoji": "🍳",
+        "description": "Frying Pan is a useful quality product from our Home & Kitchen collection.",
+        "stock": 20
+    },
+    {
+        "id": 24,
+        "name": "Dinner Plate Set",
+        "category": "Home & Kitchen",
+        "price": 950,
+        "emoji": "🍽️",
+        "description": "Dinner Plate Set is a useful quality product from our Home & Kitchen collection.",
+        "stock": 20
+    },
+    {
+        "id": 25,
+        "name": "Bedsheet Set",
+        "category": "Home & Kitchen",
+        "price": 1250,
+        "emoji": "🛏️",
+        "description": "Bedsheet Set is a useful quality product from our Home & Kitchen collection.",
+        "stock": 20
+    },
+    {
+        "id": 26,
+        "name": "Wall Clock",
+        "category": "Home & Kitchen",
+        "price": 650,
+        "emoji": "🕒",
+        "description": "Wall Clock is a useful quality product from our Home & Kitchen collection.",
+        "stock": 20
+    },
+    {
+        "id": 27,
+        "name": "Storage Basket",
+        "category": "Home & Kitchen",
+        "price": 450,
+        "emoji": "🧺",
+        "description": "Storage Basket is a useful quality product from our Home & Kitchen collection.",
+        "stock": 20
+    },
+    {
+        "id": 28,
+        "name": "Electric Kettle",
+        "category": "Home & Kitchen",
+        "price": 1450,
+        "emoji": "🫖",
+        "description": "Electric Kettle is a useful quality product from our Home & Kitchen collection.",
+        "stock": 20
+    },
+    {
+        "id": 29,
+        "name": "Table Fan",
+        "category": "Home & Kitchen",
+        "price": 1850,
+        "emoji": "🌀",
+        "description": "Table Fan is a useful quality product from our Home & Kitchen collection.",
+        "stock": 20
+    },
+    {
+        "id": 30,
+        "name": "Cushion Cover",
+        "category": "Home & Kitchen",
+        "price": 300,
+        "emoji": "🛋️",
+        "description": "Cushion Cover is a useful quality product from our Home & Kitchen collection.",
+        "stock": 20
+    },
+    {
+        "id": 31,
+        "name": "Learn PHP",
+        "category": "Books",
+        "price": 450,
+        "emoji": "📘",
+        "description": "Learn PHP is a useful quality product from our Books collection.",
+        "stock": 20
+    },
+    {
+        "id": 32,
+        "name": "JavaScript Basics",
+        "category": "Books",
+        "price": 520,
+        "emoji": "📗",
+        "description": "JavaScript Basics is a useful quality product from our Books collection.",
+        "stock": 20
+    },
+    {
+        "id": 33,
+        "name": "HTML & CSS Guide",
+        "category": "Books",
+        "price": 400,
+        "emoji": "📙",
+        "description": "HTML & CSS Guide is a useful quality product from our Books collection.",
+        "stock": 20
+    },
+    {
+        "id": 34,
+        "name": "Python for Beginners",
+        "category": "Books",
+        "price": 550,
+        "emoji": "📕",
+        "description": "Python for Beginners is a useful quality product from our Books collection.",
+        "stock": 20
+    },
+    {
+        "id": 35,
+        "name": "Web Design Handbook",
+        "category": "Books",
+        "price": 480,
+        "emoji": "📓",
+        "description": "Web Design Handbook is a useful quality product from our Books collection.",
+        "stock": 20
+    },
+    {
+        "id": 36,
+        "name": "English Grammar",
+        "category": "Books",
+        "price": 350,
+        "emoji": "📖",
+        "description": "English Grammar is a useful quality product from our Books collection.",
+        "stock": 20
+    },
+    {
+        "id": 37,
+        "name": "Mathematics Guide",
+        "category": "Books",
+        "price": 420,
+        "emoji": "📚",
+        "description": "Mathematics Guide is a useful quality product from our Books collection.",
+        "stock": 20
+    },
+    {
+        "id": 38,
+        "name": "Computer Fundamentals",
+        "category": "Books",
+        "price": 500,
+        "emoji": "📔",
+        "description": "Computer Fundamentals is a useful quality product from our Books collection.",
+        "stock": 20
+    },
+    {
+        "id": 39,
+        "name": "Story Collection",
+        "category": "Books",
+        "price": 300,
+        "emoji": "📒",
+        "description": "Story Collection is a useful quality product from our Books collection.",
+        "stock": 20
+    },
+    {
+        "id": 40,
+        "name": "Science Explorer",
+        "category": "Books",
+        "price": 390,
+        "emoji": "🔬",
+        "description": "Science Explorer is a useful quality product from our Books collection.",
+        "stock": 20
+    },
+    {
+        "id": 41,
+        "name": "Football",
+        "category": "Sports",
+        "price": 850,
+        "emoji": "⚽",
+        "description": "Football is a useful quality product from our Sports collection.",
+        "stock": 20
+    },
+    {
+        "id": 42,
+        "name": "Cricket Bat",
+        "category": "Sports",
+        "price": 1450,
+        "emoji": "🏏",
+        "description": "Cricket Bat is a useful quality product from our Sports collection.",
+        "stock": 20
+    },
+    {
+        "id": 43,
+        "name": "Badminton Racket",
+        "category": "Sports",
+        "price": 950,
+        "emoji": "🏸",
+        "description": "Badminton Racket is a useful quality product from our Sports collection.",
+        "stock": 20
+    },
+    {
+        "id": 44,
+        "name": "Yoga Mat",
+        "category": "Sports",
+        "price": 650,
+        "emoji": "🧘",
+        "description": "Yoga Mat is a useful quality product from our Sports collection.",
+        "stock": 20
+    },
+    {
+        "id": 45,
+        "name": "Skipping Rope",
+        "category": "Sports",
+        "price": 250,
+        "emoji": "🪢",
+        "description": "Skipping Rope is a useful quality product from our Sports collection.",
+        "stock": 20
+    },
+    {
+        "id": 46,
+        "name": "Gym Gloves",
+        "category": "Sports",
+        "price": 450,
+        "emoji": "🥊",
+        "description": "Gym Gloves is a useful quality product from our Sports collection.",
+        "stock": 20
+    },
+    {
+        "id": 47,
+        "name": "Basketball",
+        "category": "Sports",
+        "price": 950,
+        "emoji": "🏀",
+        "description": "Basketball is a useful quality product from our Sports collection.",
+        "stock": 20
+    },
+    {
+        "id": 48,
+        "name": "Waterproof Sports Bag",
+        "category": "Sports",
+        "price": 1150,
+        "emoji": "🎒",
+        "description": "Waterproof Sports Bag is a useful quality product from our Sports collection.",
+        "stock": 20
+    },
+    {
+        "id": 49,
+        "name": "Cycling Helmet",
+        "category": "Sports",
+        "price": 1250,
+        "emoji": "🚴",
+        "description": "Cycling Helmet is a useful quality product from our Sports collection.",
+        "stock": 20
+    },
+    {
+        "id": 50,
+        "name": "Table Tennis Set",
+        "category": "Sports",
+        "price": 750,
+        "emoji": "🏓",
+        "description": "Table Tennis Set is a useful quality product from our Sports collection.",
+        "stock": 20
+    }
 ]
