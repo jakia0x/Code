@@ -96,7 +96,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         $items[] = array(
                             "product_id" => $product['id'],
                             "name" => $product['name'],
-                            "price" => $product['price'],
+                            "price" => (float)$product['price'],
+                            "cost" => (float)($product['cost'] ?? 0),
                             "qty" => (int)$qty
                         );
 

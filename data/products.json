@@ -6,7 +6,8 @@
         "price": 1850,
         "emoji": "🎧",
         "description": "Wireless Headphones is a useful quality product from our Electronics collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 1330
     },
     {
         "id": 2,
@@ -15,7 +16,8 @@
         "price": 1450,
         "emoji": "🔊",
         "description": "Bluetooth Speaker is a useful quality product from our Electronics collection.",
-        "stock": 19
+        "stock": 19,
+        "cost": 1015
     },
     {
         "id": 3,
@@ -24,7 +26,8 @@
         "price": 2200,
         "emoji": "⌚",
         "description": "Smart Watch is a useful quality product from our Electronics collection.",
-        "stock": 19
+        "stock": 19,
+        "cost": 1605
     },
     {
         "id": 4,
@@ -33,7 +36,8 @@
         "price": 650,
         "emoji": "💾",
         "description": "USB Flash Drive 64GB is a useful quality product from our Electronics collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 440
     },
     {
         "id": 5,
@@ -42,7 +46,8 @@
         "price": 550,
         "emoji": "🖱️",
         "description": "Wireless Mouse is a useful quality product from our Electronics collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 360
     },
     {
         "id": 6,
@@ -51,7 +56,8 @@
         "price": 1950,
         "emoji": "⌨️",
         "description": "Mechanical Keyboard is a useful quality product from our Electronics collection.",
-        "stock": 19
+        "stock": 19,
+        "cost": 1405
     },
     {
         "id": 7,
@@ -60,7 +66,8 @@
         "price": 1650,
         "emoji": "🔋",
         "description": "Power Bank 20000mAh is a useful quality product from our Electronics collection.",
-        "stock": 19
+        "stock": 19,
+        "cost": 1220
     },
     {
         "id": 8,
@@ -69,7 +76,8 @@
         "price": 450,
         "emoji": "🔌",
         "description": "Phone Charger is a useful quality product from our Electronics collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 295
     },
     {
         "id": 9,
@@ -78,7 +86,8 @@
         "price": 1250,
         "emoji": "📷",
         "description": "Webcam HD is a useful quality product from our Electronics collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 900
     },
     {
         "id": 10,
@@ -87,7 +96,8 @@
         "price": 850,
         "emoji": "💡",
         "description": "LED Desk Lamp is a useful quality product from our Electronics collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 580
     },
     {
         "id": 11,
@@ -96,7 +106,8 @@
         "price": 550,
         "emoji": "👕",
         "description": "Cotton T-Shirt is a useful quality product from our Fashion collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 300
     },
     {
         "id": 12,
@@ -105,7 +116,8 @@
         "price": 1250,
         "emoji": "👖",
         "description": "Denim Jeans is a useful quality product from our Fashion collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 775
     },
     {
         "id": 13,
@@ -114,7 +126,8 @@
         "price": 950,
         "emoji": "👔",
         "description": "Casual Shirt is a useful quality product from our Fashion collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 570
     },
     {
         "id": 14,
@@ -123,7 +136,8 @@
         "price": 1850,
         "emoji": "👟",
         "description": "Sports Shoes is a useful quality product from our Fashion collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 1260
     },
     {
         "id": 15,
@@ -132,7 +146,8 @@
         "price": 650,
         "emoji": "👛",
         "description": "Leather Wallet is a useful quality product from our Fashion collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 375
     },
     {
         "id": 16,
@@ -141,7 +156,8 @@
         "price": 1450,
         "emoji": "👜",
         "description": "Ladies Handbag is a useful quality product from our Fashion collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 900
     },
     {
         "id": 17,
@@ -150,7 +166,8 @@
         "price": 750,
         "emoji": "🕶️",
         "description": "Sunglasses is a useful quality product from our Fashion collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 415
     },
     {
         "id": 18,
@@ -159,7 +176,8 @@
         "price": 1150,
         "emoji": "⌚",
         "description": "Wrist Watch is a useful quality product from our Fashion collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 750
     },
     {
         "id": 19,
@@ -168,7 +186,8 @@
         "price": 350,
         "emoji": "🧢",
         "description": "Baseball Cap is a useful quality product from our Fashion collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 195
     },
     {
         "id": 20,
@@ -177,7 +196,8 @@
         "price": 1350,
         "emoji": "🧥",
         "description": "Winter Hoodie is a useful quality product from our Fashion collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 850
     },
     {
         "id": 21,
@@ -186,7 +206,8 @@
         "price": 350,
         "emoji": "🧴",
         "description": "Water Bottle is a useful quality product from our Home & Kitchen collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 205
     },
     {
         "id": 22,
@@ -195,7 +216,8 @@
         "price": 250,
         "emoji": "☕",
         "description": "Ceramic Coffee Mug is a useful quality product from our Home & Kitchen collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 140
     },
     {
         "id": 23,
@@ -204,7 +226,8 @@
         "price": 850,
         "emoji": "🍳",
         "description": "Frying Pan is a useful quality product from our Home & Kitchen collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 525
     },
     {
         "id": 24,
@@ -213,7 +236,8 @@
         "price": 950,
         "emoji": "🍽️",
         "description": "Dinner Plate Set is a useful quality product from our Home & Kitchen collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 620
     },
     {
         "id": 25,
@@ -222,7 +246,8 @@
         "price": 1250,
         "emoji": "🛏️",
         "description": "Bedsheet Set is a useful quality product from our Home & Kitchen collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 850
     },
     {
         "id": 26,
@@ -231,7 +256,8 @@
         "price": 650,
         "emoji": "🕒",
         "description": "Wall Clock is a useful quality product from our Home & Kitchen collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 390
     },
     {
         "id": 27,
@@ -240,7 +266,8 @@
         "price": 450,
         "emoji": "🧺",
         "description": "Storage Basket is a useful quality product from our Home & Kitchen collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 250
     },
     {
         "id": 28,
@@ -249,7 +276,8 @@
         "price": 1450,
         "emoji": "🫖",
         "description": "Electric Kettle is a useful quality product from our Home & Kitchen collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 1015
     },
     {
         "id": 29,
@@ -258,7 +286,8 @@
         "price": 1850,
         "emoji": "🌀",
         "description": "Table Fan is a useful quality product from our Home & Kitchen collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 1330
     },
     {
         "id": 30,
@@ -267,7 +296,8 @@
         "price": 300,
         "emoji": "🛋️",
         "description": "Cushion Cover is a useful quality product from our Home & Kitchen collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 165
     },
     {
         "id": 31,
@@ -276,7 +306,8 @@
         "price": 450,
         "emoji": "📘",
         "description": "Learn PHP is a useful quality product from our Books collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 270
     },
     {
         "id": 32,
@@ -285,7 +316,8 @@
         "price": 520,
         "emoji": "📗",
         "description": "JavaScript Basics is a useful quality product from our Books collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 320
     },
     {
         "id": 33,
@@ -294,7 +326,8 @@
         "price": 400,
         "emoji": "📙",
         "description": "HTML & CSS Guide is a useful quality product from our Books collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 230
     },
     {
         "id": 34,
@@ -303,7 +336,8 @@
         "price": 550,
         "emoji": "📕",
         "description": "Python for Beginners is a useful quality product from our Books collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 340
     },
     {
         "id": 35,
@@ -312,7 +346,8 @@
         "price": 480,
         "emoji": "📓",
         "description": "Web Design Handbook is a useful quality product from our Books collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 290
     },
     {
         "id": 36,
@@ -321,7 +356,8 @@
         "price": 350,
         "emoji": "📖",
         "description": "English Grammar is a useful quality product from our Books collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 195
     },
     {
         "id": 37,
@@ -330,7 +366,8 @@
         "price": 420,
         "emoji": "📚",
         "description": "Mathematics Guide is a useful quality product from our Books collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 245
     },
     {
         "id": 38,
@@ -339,7 +376,8 @@
         "price": 500,
         "emoji": "📔",
         "description": "Computer Fundamentals is a useful quality product from our Books collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 310
     },
     {
         "id": 39,
@@ -348,7 +386,8 @@
         "price": 300,
         "emoji": "📒",
         "description": "Story Collection is a useful quality product from our Books collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 165
     },
     {
         "id": 40,
@@ -357,7 +396,8 @@
         "price": 390,
         "emoji": "🔬",
         "description": "Science Explorer is a useful quality product from our Books collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 225
     },
     {
         "id": 41,
@@ -366,7 +406,8 @@
         "price": 850,
         "emoji": "⚽",
         "description": "Football is a useful quality product from our Sports collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 580
     },
     {
         "id": 42,
@@ -375,7 +416,8 @@
         "price": 1450,
         "emoji": "🏏",
         "description": "Cricket Bat is a useful quality product from our Sports collection.",
-        "stock": 20
+        "stock": 19,
+        "cost": 1015
     },
     {
         "id": 43,
@@ -384,7 +426,8 @@
         "price": 950,
         "emoji": "🏸",
         "description": "Badminton Racket is a useful quality product from our Sports collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 645
     },
     {
         "id": 44,
@@ -393,7 +436,8 @@
         "price": 650,
         "emoji": "🧘",
         "description": "Yoga Mat is a useful quality product from our Sports collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 405
     },
     {
         "id": 45,
@@ -402,7 +446,8 @@
         "price": 250,
         "emoji": "🪢",
         "description": "Skipping Rope is a useful quality product from our Sports collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 140
     },
     {
         "id": 46,
@@ -411,7 +456,8 @@
         "price": 450,
         "emoji": "🥊",
         "description": "Gym Gloves is a useful quality product from our Sports collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 270
     },
     {
         "id": 47,
@@ -420,7 +466,8 @@
         "price": 950,
         "emoji": "🏀",
         "description": "Basketball is a useful quality product from our Sports collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 645
     },
     {
         "id": 48,
@@ -429,7 +476,8 @@
         "price": 1150,
         "emoji": "🎒",
         "description": "Waterproof Sports Bag is a useful quality product from our Sports collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 750
     },
     {
         "id": 49,
@@ -438,7 +486,8 @@
         "price": 1250,
         "emoji": "🚴",
         "description": "Cycling Helmet is a useful quality product from our Sports collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 875
     },
     {
         "id": 50,
@@ -447,6 +496,7 @@
         "price": 750,
         "emoji": "🏓",
         "description": "Table Tennis Set is a useful quality product from our Sports collection.",
-        "stock": 20
+        "stock": 20,
+        "cost": 490
     }
 ]

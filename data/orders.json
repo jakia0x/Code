@@ -33,7 +33,7 @@
         "total": 1850,
         "status": "Placed",
         "date": "30 Nov 2026, 07:31 AM",
-        "payment_status": "Pending"
+        "payment_status": "Paid"
     },
     {
         "id": "ES26120113341331",
@@ -101,7 +101,7 @@
         "total": 1450,
         "status": "Placed",
         "payment_method": "Cash on Delivery",
-        "payment_status": "Pending",
+        "payment_status": "Paid",
         "email_status": "Failed",
         "customer_email_status": "Failed",
         "admin_email_status": "Failed",
@@ -155,10 +155,35 @@
         "total": 3600,
         "status": "Placed",
         "payment_method": "Cash on Delivery",
-        "payment_status": "Pending",
+        "payment_status": "Paid",
         "email_status": "Sent",
         "customer_email_status": "Sent",
         "admin_email_status": "Sent",
         "date": "01 Dec 2026, 02:30 PM"
+    },
+    {
+        "id": "ES26120507060397",
+        "customer_id": "0f10658b24263d73dee3e83c0461e5d6",
+        "name": "Jakia Sultana",
+        "email": "jssinha234@gmail.com",
+        "phone": "01822865515",
+        "address": "Joydevpur, Gazipur 1700",
+        "items": [
+            {
+                "product_id": 42,
+                "name": "Cricket Bat",
+                "price": 1450,
+                "unit_cost": 0,
+                "qty": 1
+            }
+        ],
+        "total": 1450,
+        "status": "Placed",
+        "payment_method": "Cash on Delivery",
+        "payment_status": "Pending",
+        "email_status": "Sent",
+        "customer_email_status": "Sent",
+        "admin_email_status": "Sent",
+        "date": "05 Dec 2026, 07:06 AM"
     }
 ]

@@ -60,6 +60,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['add_product'])) {
     $name = trim($_POST['name'] ?? '');
     $category = trim($_POST['category'] ?? '');
     $price = (float)($_POST['price'] ?? 0);
+    $cost = (float)($_POST['cost'] ?? 0);
     $emoji = trim($_POST['emoji'] ?? '📦');
     $description = trim($_POST['description'] ?? '');
 
@@ -74,6 +75,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['add_product'])) {
     if (
         $name === '' ||
         $price <= 0 ||
+        $cost <= 0 ||
         !in_array($category, $categories, true)
     ) {
         $error = "Please enter valid product information.";
@@ -93,6 +95,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['add_product'])) {
             'name' => $name,
             'category' => $category,
             'price' => $price,
+            'cost' => $cost,
             'emoji' => $emoji !== '' ? $emoji : '📦',
             'description' => $description !== ''
                 ? $description
@@ -102,6 +105,37 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['add_product'])) {
 
         saveProductsData($products);
         $message = "Product added successfully. Initial stock is 20.";
+    }
+}
+
+// Edit product details and purchase cost.
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['edit_product'])) {
+    $productId = (int)($_POST['product_id'] ?? 0);
+    $name = trim($_POST['edit_name'] ?? '');
+    $category = trim($_POST['edit_category'] ?? '');
+    $price = (float)($_POST['edit_price'] ?? 0);
+    $cost = (float)($_POST['edit_cost'] ?? 0);
+    $emoji = trim($_POST['edit_emoji'] ?? '📦');
+    $description = trim($_POST['edit_description'] ?? '');
+    $allowedCategories = array('Electronics','Fashion','Home & Kitchen','Books','Sports');
+    if ($productId <= 0 || $name === '' || $price <= 0 || $cost <= 0 || !in_array($category, $allowedCategories, true)) {
+        $error = 'Please enter valid product details. Cost Price must be greater than zero.';
+    } else {
+        $products = getProducts();
+        foreach ($products as &$product) {
+            if ((int)$product['id'] === $productId) {
+                $product['name'] = $name;
+                $product['category'] = $category;
+                $product['price'] = $price;
+                $product['cost'] = $cost;
+                $product['emoji'] = $emoji !== '' ? $emoji : '📦';
+                $product['description'] = $description;
+                break;
+            }
+        }
+        unset($product);
+        saveProductsData($products);
+        $message = 'Product details updated successfully.';
     }
 }
 
@@ -161,6 +195,10 @@ $stockChanged = false;
 foreach ($products as &$product) {
     if (!isset($product['stock'])) {
         $product['stock'] = 20;
+        $stockChanged = true;
+    }
+    if (!isset($product['cost'])) {
+        $product['cost'] = 0;
         $stockChanged = true;
     }
 }
@@ -981,7 +1019,7 @@ include "header.php";
                 Customers
             </a>
 
-            <a href="#analytics" data-panel="analytics">
+            <a href="admin_analytics.php">
                 <span class="menu-icon">▥</span>
                 Analytics
             </a>
@@ -1138,7 +1176,9 @@ include "header.php";
                             <th>ID</th>
                             <th>Product</th>
                             <th>Category</th>
-                            <th>Price</th>
+                            <th>Selling Price</th>
+                            <th>Product Cost</th>
+                            <th>Profit / Loss per Unit</th>
                             <th>Sold</th>
                             <th>Stock</th>
                             <th>Update</th>
@@ -1166,6 +1206,13 @@ include "header.php";
                                 <td><?php echo htmlspecialchars($product['category']); ?></td>
 
                                 <td><?php echo money($product['price']); ?></td>
+                                <td><?php echo money($product['cost'] ?? 0); ?></td>
+                                <td>
+                                    <?php $unitMargin = (float)$product['price'] - (float)($product['cost'] ?? 0); ?>
+                                    <span class="admin-badge <?php echo $unitMargin < 0 ? 'red' : ''; ?>">
+                                        <?php echo ($unitMargin < 0 ? 'Loss ' : 'Profit ') . money(abs($unitMargin)); ?>
+                                    </span>
+                                </td>
 
                                 <td>
                                     <?php echo (int)($productSales[$product['id']] ?? 0); ?>
@@ -1196,6 +1243,23 @@ include "header.php";
                                         </button>
 
                                     </form>
+                                    <details class="product-edit-details">
+                                        <summary>Edit</summary>
+                                        <form method="post" class="product-edit-form">
+                                            <input type="hidden" name="product_id" value="<?php echo (int)$product['id']; ?>">
+                                            <label>Name<input name="edit_name" value="<?php echo htmlspecialchars($product['name'], ENT_QUOTES, 'UTF-8'); ?>" required></label>
+                                            <label>Category<select name="edit_category" required>
+                                                <?php foreach (array('Electronics','Fashion','Home & Kitchen','Books','Sports') as $categoryOption): ?>
+                                                    <option value="<?php echo htmlspecialchars($categoryOption); ?>" <?php echo ($product['category'] ?? '') === $categoryOption ? 'selected' : ''; ?>><?php echo htmlspecialchars($categoryOption); ?></option>
+                                                <?php endforeach; ?>
+                                            </select></label>
+                                            <label>Selling price (৳)<input type="number" name="edit_price" min="1" step="0.01" value="<?php echo (float)$product['price']; ?>" required></label>
+                                            <label>Product cost (৳)<input type="number" name="edit_cost" min="0.01" step="0.01" value="<?php echo (float)($product['cost'] ?? 0); ?>" required></label>
+                                            <label>Emoji<input name="edit_emoji" value="<?php echo htmlspecialchars($product['emoji'] ?? '📦', ENT_QUOTES, 'UTF-8'); ?>"></label>
+                                            <label>Description<textarea name="edit_description" rows="2"><?php echo htmlspecialchars($product['description'] ?? '', ENT_QUOTES, 'UTF-8'); ?></textarea></label>
+                                            <button type="submit" name="edit_product">Save changes</button>
+                                        </form>
+                                    </details>
 
                                 </td>
 
@@ -1240,6 +1304,11 @@ include "header.php";
                         <label>
                             Price (৳)
                             <input type="number" name="price" min="1" required>
+                        </label>
+
+                        <label>
+                            Product Cost (৳)
+                            <input type="number" name="cost" min="0.01" step="0.01" required>
                         </label>
 
                         <label>
@@ -1656,133 +1725,17 @@ include "header.php";
 
 
         <!-- ANALYTICS -->
-
         <section id="analytics" class="admin-panel">
-
             <div class="admin-panel-heading">
                 <span class="eyebrow">BUSINESS PERFORMANCE</span>
-                <h3>Analytics</h3>
-                <p class="muted">Sales and order overview for the last six months.</p>
+                <h3>Analytics & Reports</h3>
+                <p class="muted">Open the dedicated monthly profit and loss dashboard.</p>
             </div>
-
-            <div class="admin-stats">
-
-                <div class="admin-stat-card">
-                    <span>Total Sales</span>
-                    <strong><?php echo money($totalSales); ?></strong>
-                </div>
-
-                <div class="admin-stat-card">
-                    <span>Successful Orders</span>
-                    <strong><?php echo $activeOrders; ?></strong>
-                </div>
-
-                <div class="admin-stat-card">
-                    <span>Cancelled Orders</span>
-                    <strong><?php echo $cancelledOrders; ?></strong>
-                </div>
-
+            <div class="admin-form-card">
+                <h3>Monthly business report</h3>
+                <p class="muted">Review revenue, product costs, profit, loss, daily trends and product performance.</p>
+                <a class="btn" href="admin_analytics.php">Open Analytics Dashboard →</a>
             </div>
-
-            <div class="analytics-card">
-
-                <h3>Monthly Sales</h3>
-
-                <?php foreach ($monthlySales as $month): ?>
-
-                    <?php
-                    $width = $maxMonthlySales > 0
-                        ? ($month['sales'] / $maxMonthlySales) * 100
-                        : 0;
-                    ?>
-
-                    <div class="analytics-row">
-
-                        <span><?php echo htmlspecialchars($month['label']); ?></span>
-
-                        <div class="analytics-track">
-                            <div
-                                class="analytics-fill"
-                                style="width: <?php echo $width; ?>%;"
-                            ></div>
-                        </div>
-
-                        <span class="analytics-number">
-                            <?php echo money($month['sales']); ?>
-                        </span>
-
-                    </div>
-
-                <?php endforeach; ?>
-
-            </div>
-
-            <div class="admin-table-wrap">
-
-                <table class="admin-table">
-
-                    <thead>
-                        <tr>
-                            <th>Month</th>
-                            <th>Orders</th>
-                            <th>Sales</th>
-                        </tr>
-                    </thead>
-
-                    <tbody>
-
-                        <?php foreach ($monthlySales as $month): ?>
-
-                            <tr>
-                                <td><?php echo htmlspecialchars($month['label']); ?></td>
-                                <td><?php echo $month['orders']; ?></td>
-                                <td><?php echo money($month['sales']); ?></td>
-                            </tr>
-
-                        <?php endforeach; ?>
-
-                    </tbody>
-
-                </table>
-
-            </div>
-
-            <div class="analytics-card">
-
-                <h3>Product Sales Report</h3>
-
-                <div class="admin-table-wrap">
-
-                    <table class="admin-table">
-
-                        <thead>
-                            <tr>
-                                <th>Product</th>
-                                <th>Quantity Sold</th>
-                                <th>Available Stock</th>
-                            </tr>
-                        </thead>
-
-                        <tbody>
-
-                            <?php foreach ($products as $product): ?>
-
-                                <tr>
-                                    <td><?php echo htmlspecialchars($product['name']); ?></td>
-                                    <td><?php echo (int)($productSales[$product['id']] ?? 0); ?></td>
-                                    <td><?php echo (int)($product['stock'] ?? 0); ?></td>
-                                </tr>
-
-                            <?php endforeach; ?>
-
-                        </tbody>
-
-                    </table>
-
-                </div>
-
-            </div>
-
         </section>
 
 
@@ -1973,12 +1926,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
         link.addEventListener("click", function (event) {
 
-            event.preventDefault();
-
             const panelId = this.dataset.panel;
-
+            if (!panelId) return;
+            event.preventDefault();
             showPanel(panelId);
-
             history.replaceState(null, "", "#" + panelId);
 
         });
